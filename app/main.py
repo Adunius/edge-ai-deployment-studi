@@ -16,7 +16,7 @@ st.set_page_config(page_title="Edge AI Deployment Studio", page_icon="⚡", layo
 @st.cache_resource
 def load_universal_model():
     try:
-        return joblib.load('../models/universal_xgb_model.pkl')
+        return joblib.load('models/universal_xgb_model.pkl')
     except FileNotFoundError:
         st.error("❌ Помилка: Файл 'universal_xgb_model.pkl' не знайдено.")
         st.stop()
